@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>x64</PlatformTarget>
+    <Configurations>Debug;Release</Configurations>
+    <Platforms>x64</Platforms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>HikvisionViewer</AssemblyName>
+    <RootNamespace>HikvisionViewer.UI</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HikvisionViewer.Core\HikvisionViewer.Core.csproj" />
+    <ProjectReference Include="..\HikvisionViewer.Models\HikvisionViewer.Models.csproj" />
+    <ProjectReference Include="..\HikvisionViewer.Services\HikvisionViewer.Services.csproj" />
+    <ProjectReference Include="..\HikvisionViewer.VideoEngine\HikvisionViewer.VideoEngine.csproj" />
+  </ItemGroup>
+</Project>

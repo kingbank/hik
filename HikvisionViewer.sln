@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HikvisionViewer.UI", "src\HikvisionViewer.UI\HikvisionViewer.UI.csproj", "{20C9F835-9913-44C8-B46E-F559D289F8E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HikvisionViewer.Services", "src\HikvisionViewer.Services\HikvisionViewer.Services.csproj", "{CD8C3D12-8674-47C5-948D-D35DD44D7FE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HikvisionViewer.VideoEngine", "src\HikvisionViewer.VideoEngine\HikvisionViewer.VideoEngine.csproj", "{2E1D77B3-74E6-4717-938B-78F43991039A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HikvisionViewer.Models", "src\HikvisionViewer.Models\HikvisionViewer.Models.csproj", "{A455837C-7014-4DA3-99A0-77D1ED145996}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HikvisionViewer.Core", "src\HikvisionViewer.Core\HikvisionViewer.Core.csproj", "{BD9C2357-6BC1-462E-ABE7-8AB60ACBCEC7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20C9F835-9913-44C8-B46E-F559D289F8E3}.Debug|x64.ActiveCfg = Debug|x64
+		{20C9F835-9913-44C8-B46E-F559D289F8E3}.Debug|x64.Build.0 = Debug|x64
+		{20C9F835-9913-44C8-B46E-F559D289F8E3}.Release|x64.ActiveCfg = Release|x64
+		{20C9F835-9913-44C8-B46E-F559D289F8E3}.Release|x64.Build.0 = Release|x64
+		{CD8C3D12-8674-47C5-948D-D35DD44D7FE5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{CD8C3D12-8674-47C5-948D-D35DD44D7FE5}.Debug|x64.Build.0 = Debug|Any CPU
+		{CD8C3D12-8674-47C5-948D-D35DD44D7FE5}.Release|x64.ActiveCfg = Release|Any CPU
+		{CD8C3D12-8674-47C5-948D-D35DD44D7FE5}.Release|x64.Build.0 = Release|Any CPU
+		{2E1D77B3-74E6-4717-938B-78F43991039A}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2E1D77B3-74E6-4717-938B-78F43991039A}.Debug|x64.Build.0 = Debug|Any CPU
+		{2E1D77B3-74E6-4717-938B-78F43991039A}.Release|x64.ActiveCfg = Release|Any CPU
+		{2E1D77B3-74E6-4717-938B-78F43991039A}.Release|x64.Build.0 = Release|Any CPU
+		{A455837C-7014-4DA3-99A0-77D1ED145996}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A455837C-7014-4DA3-99A0-77D1ED145996}.Debug|x64.Build.0 = Debug|Any CPU
+		{A455837C-7014-4DA3-99A0-77D1ED145996}.Release|x64.ActiveCfg = Release|Any CPU
+		{A455837C-7014-4DA3-99A0-77D1ED145996}.Release|x64.Build.0 = Release|Any CPU
+		{BD9C2357-6BC1-462E-ABE7-8AB60ACBCEC7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BD9C2357-6BC1-462E-ABE7-8AB60ACBCEC7}.Debug|x64.Build.0 = Debug|Any CPU
+		{BD9C2357-6BC1-462E-ABE7-8AB60ACBCEC7}.Release|x64.ActiveCfg = Release|Any CPU
+		{BD9C2357-6BC1-462E-ABE7-8AB60ACBCEC7}.Release|x64.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB3A5040-94C3-44B3-AD4B-3381121F0F9D}
+	EndGlobalSection
+EndGlobal
